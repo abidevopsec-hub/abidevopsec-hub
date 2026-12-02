@@ -18,12 +18,12 @@ In my current IT work, I support enterprise applications, automate tasks with Po
 
 ## Technical toolkit
 
-- **Cloud:** Microsoft Azure, Azure CLI, Entra ID, VNets, NSGs, Bastion, Private Endpoints, Key Vault, ACR and AKS
+- **Cloud and platform:** Microsoft Azure, Azure CLI, Entra ID, VNets, NSGs, Bastion, Private Endpoints, Key Vault, ACR and AKS; AWS project exposure
 - **Infrastructure as Code:** Terraform and Bicep
 - **Automation and scripting:** PowerShell, Bash, Python and Microsoft Graph
 - **CI/CD and security:** Git, GitHub Actions, CodeQL, Trivy and Gitleaks
 - **Containers and systems:** Docker, Kubernetes/AKS project exposure, Linux
-- **IT operations:** Intune, WDAC application control, application deployment, access support and incident troubleshooting
+- **Monitoring and operations:** Datadog exposure, Intune, WDAC application control, application deployment, access support and incident troubleshooting
 
 ## Certifications and current learning
 
