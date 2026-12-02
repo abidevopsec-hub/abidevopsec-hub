@@ -10,7 +10,7 @@ In my current IT work, I support enterprise applications, automate tasks with Po
 
 | Project | What I worked on |
 |---|---|
-| [Secure Azure architecture — Azure Fundamentals project](https://uk.linkedin.com/in/abiodunojubanire) | Hub-and-spoke virtual network peering, Azure Bastion access over port 443, private endpoints for Blob Storage, Key Vault, managed identities and NSG traffic controls. |
+| [Secure Azure architecture — Azure Fundamentals project](https://github.com/abidevopsec-hub/Azure-Networking-Project) | Hub-and-spoke virtual network peering, Azure Bastion access over port 443, private endpoints for Blob Storage, Key Vault, managed identities and NSG traffic controls. [Project overview on LinkedIn](https://uk.linkedin.com/in/abiodunojubanire). |
 | [Azure Network Traffic Management](https://github.com/abidevopsec-hub/azure-network-traffic-management) | Bicep deployment of a segmented VNet, Ubuntu backend VMs, Standard Load Balancer for Layer 4 traffic, and Application Gateway v2 for URL path routing. Includes Bash deployment, validation and cleanup scripts, plus GitHub Actions Bicep checks. |
 | [DevSecOps CI/CD pipeline](https://github.com/abidevopsec-hub/devsecops-pipeline-project-1) | GitHub Actions pipeline practice using CodeQL, Trivy and Gitleaks for code, dependency, container, IaC and secret scanning. The sample vulnerabilities are intentional for learning and should never be deployed. |
 | **Azure infrastructure with Terraform** | Hands-on build using Azure Resource Groups, Storage for remote state, ACR, AKS and Key Vault. Practised managed identity and RBAC assignments, state locking, backend permissions, and troubleshooting deployment and regional VM SKU issues. |
